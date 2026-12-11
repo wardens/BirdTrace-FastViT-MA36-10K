@@ -22,7 +22,7 @@ See the [release notes](https://github.com/wardens/BirdTrace-FastViT-MA36-10K/re
 
 ## Training data
 
-BirdTrace reports that the model was trained using approximately 45 million bird images across 10,480 bird classes.
+BirdTrace reports that the model was trained using approximately 4.6 million bird images across 10,480 bird classes.
 
 The model uses the FastViT-MA36 architecture. It was not initialized from Apple's pretrained model weights, and subsequent training did not use Apple pretrained weights.
 
